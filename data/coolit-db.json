@@ -1,0 +1,741 @@
+{
+  "users": [
+    {
+      "id": "cust_camille",
+      "role": "customer",
+      "email": "camille@coolit.fr",
+      "password": "password123",
+      "name": "Camille Laurent",
+      "phone": "+33 6 42 18 90 11",
+      "city": "Paris",
+      "neighborhood": "Bastille · Paris 11e",
+      "lat": 48.8566,
+      "lng": 2.3712,
+      "avatarUrl": "/src/assets/images/cook_portrait_warm_1797362752778.jpg",
+      "gdprConsentAt": "2026-12-14T19:32:24.206Z",
+      "status": "active",
+      "blockedUserIds": [],
+      "cuisines": [
+        "Maghrebi",
+        "French",
+        "Thai",
+        "Senegalese"
+      ],
+      "diet": [
+        "Halal-friendly"
+      ],
+      "allergies": [
+        "Tree nuts"
+      ],
+      "address": "14 Rue de la Roquette, 75011 Paris (Code 42B)",
+      "favoriteCookIds": [
+        "cook_nadia"
+      ],
+      "bio": "",
+      "cookCuisines": [],
+      "signatureDishes": [],
+      "availabilitySlots": [],
+      "serviceAreaKm": 5,
+      "verificationStatus": "verified",
+      "isOnline": false,
+      "rating": 4.9,
+      "reviewCount": 7,
+      "completedOrders": 7
+    },
+    {
+      "id": "cook_nadia",
+      "role": "cook",
+      "email": "nadia@coolit.fr",
+      "password": "password123",
+      "name": "Chef Nadia Benali",
+      "phone": "+33 6 88 21 44 09",
+      "city": "Paris",
+      "neighborhood": "Belleville · Paris 11e",
+      "lat": 48.8672,
+      "lng": 2.3794,
+      "avatarUrl": "/src/assets/images/cook_portrait_warm_1797362752778.jpg",
+      "gdprConsentAt": "2026-12-14T19:32:24.206Z",
+      "status": "active",
+      "blockedUserIds": [],
+      "cuisines": [
+        "Maghrebi",
+        "Mediterranean"
+      ],
+      "diet": [
+        "Halal",
+        "Vegetarian options"
+      ],
+      "allergies": [],
+      "address": "42 Boulevard de Belleville, 75020 Paris",
+      "favoriteCookIds": [],
+      "bio": "Grandmother-taught Fez & Algiers recipes slow-cooked in clay tagines with organic market produce from Marché d’Aligre.",
+      "cookCuisines": [
+        "Maghrebi",
+        "Mediterranean",
+        "French"
+      ],
+      "signatureDishes": [
+        {
+          "id": "sig_1",
+          "name": "Couscous Royal Agneau & Légumes",
+          "cuisine": "Maghrebi",
+          "photoUrl": "/src/assets/images/dish_couscous_royal_1797362751948.jpg",
+          "typicalPrice": 28,
+          "description": "Hand-rolled semolina, 7-hour lamb shoulder, saffron chickpeas & caramelized onions."
+        },
+        {
+          "id": "sig_2",
+          "name": "Boeuf Bourguignon Tradition",
+          "cuisine": "French",
+          "photoUrl": "/src/assets/images/dish_boeuf_bourguignon_1797362751572.jpg",
+          "typicalPrice": 32,
+          "description": "Charolais beef braised in Pinot Noir with pearl onions and wild thyme."
+        }
+      ],
+      "availabilitySlots": [
+        "Lunch 12:00-14:30",
+        "Dinner 18:30-21:30",
+        "Weekend Brunch"
+      ],
+      "serviceAreaKm": 6,
+      "verificationStatus": "verified",
+      "idDocumentName": "CNI_Nadia_Benali_FR.pdf",
+      "hygieneCertName": "HACCP_Hygiene_Paris_2026.pdf",
+      "isOnline": true,
+      "rating": 4.94,
+      "reviewCount": 48,
+      "completedOrders": 52
+    },
+    {
+      "id": "cook_kenji",
+      "role": "cook",
+      "email": "kenji@coolit.fr",
+      "password": "password123",
+      "name": "Chef Kenji Takahashi",
+      "phone": "+33 6 51 77 33 20",
+      "city": "Paris",
+      "neighborhood": "Le Marais · Paris 3e",
+      "lat": 48.8618,
+      "lng": 2.3589,
+      "avatarUrl": "/src/assets/images/dish_pad_thai_1797362751254.jpg",
+      "gdprConsentAt": "2026-12-14T19:32:24.206Z",
+      "status": "active",
+      "blockedUserIds": [],
+      "cuisines": [
+        "Thai",
+        "Japanese"
+      ],
+      "diet": [
+        "Pescatarian",
+        "Dairy-free"
+      ],
+      "allergies": [],
+      "address": "19 Rue de Bretagne, 75003 Paris",
+      "favoriteCookIds": [],
+      "bio": "Former Osaka & Bangkok street-kitchen cook bringing wok-hei Pad Thai, hand-pulled broths, and interactive home cooking workshops.",
+      "cookCuisines": [
+        "Thai",
+        "Japanese",
+        "Asian Fusion"
+      ],
+      "signatureDishes": [
+        {
+          "id": "sig_3",
+          "name": "Pad Thai Tigre & Tamarind Maison",
+          "cuisine": "Thai",
+          "photoUrl": "/src/assets/images/dish_pad_thai_1797362751254.jpg",
+          "typicalPrice": 22,
+          "description": "Tamarind-palm sugar glaze, tiger prawns, toasted peanuts, and crispy tofu."
+        }
+      ],
+      "availabilitySlots": [
+        "Lunch 12:00-14:00",
+        "Dinner 19:00-22:00"
+      ],
+      "serviceAreaKm": 5,
+      "verificationStatus": "verified",
+      "idDocumentName": "Titre_Sejour_Kenji_FR.pdf",
+      "hygieneCertName": "HACCP_Formation_2025.pdf",
+      "isOnline": true,
+      "rating": 4.88,
+      "reviewCount": 31,
+      "completedOrders": 34
+    },
+    {
+      "id": "cook_aminata",
+      "role": "cook",
+      "email": "aminata@coolit.fr",
+      "password": "password123",
+      "name": "Chef Aminata Diallo",
+      "phone": "+33 6 70 19 84 62",
+      "city": "Paris",
+      "neighborhood": "Montmartre · Paris 18e",
+      "lat": 48.8842,
+      "lng": 2.3452,
+      "avatarUrl": "/src/assets/images/dish_thieboudienne_1797362752170.jpg",
+      "gdprConsentAt": "2026-12-14T19:32:24.206Z",
+      "status": "active",
+      "blockedUserIds": [],
+      "cuisines": [
+        "Senegalese",
+        "West African"
+      ],
+      "diet": [
+        "Halal"
+      ],
+      "allergies": [],
+      "address": "8 Rue Ramey, 75018 Paris",
+      "favoriteCookIds": [],
+      "bio": "Dakar home-style Thieboudienne, Yassa Poulet, and Mafé cooked fresh to order for families and dinner parties.",
+      "cookCuisines": [
+        "Senegalese",
+        "West African"
+      ],
+      "signatureDishes": [
+        {
+          "id": "sig_4",
+          "name": "Thieboudienne Rouge Traditionnel",
+          "cuisine": "Senegalese",
+          "photoUrl": "/src/assets/images/dish_thieboudienne_1797362752170.jpg",
+          "typicalPrice": 26,
+          "description": "Broken jasmine rice simmered in tomato-tamarind broth with sea bream, cassava & sweet potato."
+        }
+      ],
+      "availabilitySlots": [
+        "Dinner 18:00-22:00",
+        "Weekend All Day"
+      ],
+      "serviceAreaKm": 8,
+      "verificationStatus": "verified",
+      "idDocumentName": "Passport_Aminata_SN_FR.pdf",
+      "hygieneCertName": "Hygiene_Alimentaire_2026.pdf",
+      "isOnline": true,
+      "rating": 4.97,
+      "reviewCount": 64,
+      "completedOrders": 69
+    },
+    {
+      "id": "cook_priya",
+      "role": "cook",
+      "email": "priya@coolit.fr",
+      "password": "password123",
+      "name": "Chef Priya Nair",
+      "phone": "+33 6 33 94 12 75",
+      "city": "Paris",
+      "neighborhood": "Saint-Germain · Paris 6e",
+      "lat": 48.8519,
+      "lng": 2.3338,
+      "avatarUrl": "/src/assets/images/dish_biryani_hyderabadi_1797362752364.jpg",
+      "gdprConsentAt": "2026-12-14T19:32:24.206Z",
+      "status": "active",
+      "blockedUserIds": [],
+      "cuisines": [
+        "Indian",
+        "South Asian"
+      ],
+      "diet": [
+        "Halal",
+        "Vegetarian",
+        "Gluten-free"
+      ],
+      "allergies": [],
+      "address": "27 Rue du Cherche-Midi, 75006 Paris",
+      "favoriteCookIds": [],
+      "bio": "Dum-cooked Hyderabadi biryanis, whole-spice masalas, and live video cooking lessons from my Left Bank kitchen.",
+      "cookCuisines": [
+        "Indian",
+        "South Asian"
+      ],
+      "signatureDishes": [
+        {
+          "id": "sig_5",
+          "name": "Hyderabadi Saffron Lamb Biryani",
+          "cuisine": "Indian",
+          "photoUrl": "/src/assets/images/dish_biryani_hyderabadi_1797362752364.jpg",
+          "typicalPrice": 30,
+          "description": "Aged basmati steamed under pastry seal with saffron milk, mint & roasted shallots."
+        }
+      ],
+      "availabilitySlots": [
+        "Lunch 11:30-14:00",
+        "Dinner 18:30-21:30"
+      ],
+      "serviceAreaKm": 6,
+      "verificationStatus": "verified",
+      "idDocumentName": "ID_Priya_Nair.pdf",
+      "hygieneCertName": "HACCP_Paris6_2026.pdf",
+      "isOnline": true,
+      "rating": 4.91,
+      "reviewCount": 27,
+      "completedOrders": 29
+    },
+    {
+      "id": "cook_matteo",
+      "role": "cook",
+      "email": "matteo@coolit.fr",
+      "password": "password123",
+      "name": "Chef Matteo Rossi",
+      "phone": "+33 6 91 02 55 48",
+      "city": "Paris",
+      "neighborhood": "Batignolles · Paris 17e",
+      "lat": 48.8845,
+      "lng": 2.3189,
+      "avatarUrl": "/src/assets/images/dish_boeuf_bourguignon_1797362751572.jpg",
+      "gdprConsentAt": "2026-12-14T19:32:24.206Z",
+      "status": "active",
+      "blockedUserIds": [],
+      "cuisines": [
+        "Italian"
+      ],
+      "diet": [
+        "Vegetarian"
+      ],
+      "allergies": [],
+      "address": "5 Rue des Dames, 75017 Paris",
+      "favoriteCookIds": [],
+      "bio": "Bolognese handmade tagliatelle, saffron risotto, and tiramisu from family recipes. Just uploaded hygiene docs for review!",
+      "cookCuisines": [
+        "Italian",
+        "Mediterranean"
+      ],
+      "signatureDishes": [
+        {
+          "id": "sig_6",
+          "name": "Tagliatelle al Ragù Bolognese",
+          "cuisine": "Italian",
+          "photoUrl": "/src/assets/images/dish_boeuf_bourguignon_1797362751572.jpg",
+          "typicalPrice": 24,
+          "description": "Fresh egg pasta rolled by hand with 5-hour slow simmered ragù."
+        }
+      ],
+      "availabilitySlots": [
+        "Dinner 19:00-22:00"
+      ],
+      "serviceAreaKm": 5,
+      "verificationStatus": "pending",
+      "idDocumentName": "CartaIdentita_Matteo_IT.pdf",
+      "hygieneCertName": "HACCP_Pending_Check.pdf",
+      "isOnline": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "completedOrders": 0
+    },
+    {
+      "id": "admin_coolit",
+      "role": "admin",
+      "email": "admin@coolit.fr",
+      "password": "password123",
+      "name": "Claire Moreau (Admin)",
+      "phone": "+33 1 42 68 55 00",
+      "city": "Paris",
+      "neighborhood": "République · Paris 10e",
+      "lat": 48.8675,
+      "lng": 2.3638,
+      "avatarUrl": "/src/assets/images/cook_portrait_warm_1797362752778.jpg",
+      "gdprConsentAt": "2026-12-14T19:32:24.206Z",
+      "status": "active",
+      "blockedUserIds": [],
+      "cuisines": [],
+      "diet": [],
+      "allergies": [],
+      "address": "COOLIT HQ, Paris",
+      "favoriteCookIds": [],
+      "bio": "Platform Trust, Hygiene Verification & Dispute Resolution Lead.",
+      "cookCuisines": [],
+      "signatureDishes": [],
+      "availabilitySlots": [],
+      "serviceAreaKm": 0,
+      "verificationStatus": "verified",
+      "isOnline": false,
+      "rating": 5,
+      "reviewCount": 0,
+      "completedOrders": 0
+    }
+  ],
+  "requests": [
+    {
+      "id": "req_101",
+      "customerId": "cust_camille",
+      "customerName": "Camille Laurent",
+      "customerAvatar": "/src/assets/images/cook_portrait_warm_1797362752778.jpg",
+      "city": "Paris",
+      "neighborhood": "Bastille · Paris 11e",
+      "lat": 48.8566,
+      "lng": 2.3712,
+      "exactAddress": "14 Rue de la Roquette, 75011 Paris (Code 42B)",
+      "dishName": "Authentic Couscous Royal (Lamb & 7 Vegetables)",
+      "cuisine": "Maghrebi",
+      "photoUrl": "/src/assets/images/dish_couscous_royal_1797362751948.jpg",
+      "notes": "Family dinner tonight—looking for tender lamb, sweet caramelized onions (tfaya), and harissa on the side. No walnuts/almonds please.",
+      "serviceType": "cook_for_me",
+      "ingredientMode": "cook_buys_all",
+      "ingredientsHave": [
+        "Olive oil",
+        "Harissa"
+      ],
+      "ingredientsMissing": [
+        "Lamb shoulder",
+        "Fine semolina",
+        "Chickpeas",
+        "Carrots & squash",
+        "Saffron & ras el hanout"
+      ],
+      "maxGroceryBudget": 18,
+      "portions": 3,
+      "allergies": [
+        "Tree nuts"
+      ],
+      "diet": [
+        "Halal-friendly"
+      ],
+      "scheduledDate": "2026-12-15",
+      "scheduledTime": "19:45",
+      "placeType": "delivery",
+      "recommendedMin": 28,
+      "recommendedMax": 42,
+      "offeredPrice": 32,
+      "status": "open",
+      "declinedByCookIds": [],
+      "createdAt": "2026-12-15T19:31:24.206Z",
+      "expiresAt": "2026-12-15T21:32:24.206Z"
+    },
+    {
+      "id": "req_102",
+      "customerId": "cust_camille",
+      "customerName": "Camille Laurent",
+      "customerAvatar": "/src/assets/images/cook_portrait_warm_1797362752778.jpg",
+      "city": "Paris",
+      "neighborhood": "Bastille · Paris 11e",
+      "lat": 48.8566,
+      "lng": 2.3712,
+      "exactAddress": "14 Rue de la Roquette, 75011 Paris (Code 42B)",
+      "dishName": "Pad Thai Workshop (Cook with me)",
+      "cuisine": "Thai",
+      "photoUrl": "/src/assets/images/dish_pad_thai_1797362751254.jpg",
+      "notes": "Want to learn authentic tamarind sauce balance and wok technique together in my kitchen or yours!",
+      "serviceType": "cook_with_me",
+      "ingredientMode": "have_some",
+      "ingredientsHave": [
+        "Rice noodles",
+        "Eggs",
+        "Garlic",
+        "Soy sauce"
+      ],
+      "ingredientsMissing": [
+        "Tamarind paste",
+        "Tiger prawns",
+        "Garlic chives",
+        "Bean sprouts"
+      ],
+      "maxGroceryBudget": 12,
+      "portions": 2,
+      "allergies": [
+        "Tree nuts"
+      ],
+      "diet": [
+        "Dairy-free"
+      ],
+      "scheduledDate": "2026-12-16",
+      "scheduledTime": "18:30",
+      "placeType": "cook_home",
+      "recommendedMin": 18,
+      "recommendedMax": 32,
+      "offeredPrice": 24,
+      "status": "open",
+      "declinedByCookIds": [],
+      "createdAt": "2026-12-15T19:31:24.206Z",
+      "expiresAt": "2026-12-15T21:32:24.206Z"
+    }
+  ],
+  "offers": [
+    {
+      "id": "off_201",
+      "requestId": "req_101",
+      "cookId": "cook_nadia",
+      "cookName": "Chef Nadia Benali",
+      "cookAvatar": "/src/assets/images/cook_portrait_warm_1797362752778.jpg",
+      "cookRating": 4.94,
+      "cookReviewCount": 48,
+      "cookDistanceKm": 1.32,
+      "cookNeighborhood": "Belleville · Paris 11e",
+      "status": "pending",
+      "cookingPrice": 32,
+      "groceryCost": 15.5,
+      "ingredientBreakdown": [
+        {
+          "item": "Halal lamb shoulder (750g, Marché d’Aligre)",
+          "provider": "cook"
+        },
+        {
+          "item": "Hand-rolled fine semolina & chickpeas",
+          "provider": "cook"
+        },
+        {
+          "item": "Heirloom carrots, turnips, butternut & tfaya onions",
+          "provider": "cook"
+        },
+        {
+          "item": "Cold-pressed olive oil & rose harissa",
+          "provider": "customer"
+        }
+      ],
+      "menuDescription": "Royal Couscous for 3 with caramelized onion tfaya, saffron broth, and homemade harissa—strictly nut-free (no toasted almonds).",
+      "readyTime": "19:45",
+      "placeType": "delivery",
+      "message": "Bonsoir Camille! I am 1.3 km away in Belleville and can deliver it piping hot in clay-lined containers at 19:45.",
+      "counterRound": 0,
+      "lastActionBy": "cook",
+      "history": [
+        {
+          "round": 0,
+          "actor": "cook",
+          "cookingPrice": 32,
+          "groceryCost": 15.5,
+          "note": "Accepted your €32 cooking offer with nut-free prep.",
+          "at": "2026-12-15T19:31:24.206Z"
+        }
+      ],
+      "createdAt": "2026-12-15T19:31:24.206Z",
+      "expiresAt": "2026-12-15T19:41:24.206Z"
+    },
+    {
+      "id": "off_202",
+      "requestId": "req_101",
+      "cookId": "cook_aminata",
+      "cookName": "Chef Aminata Diallo",
+      "cookAvatar": "/src/assets/images/dish_thieboudienne_1797362752170.jpg",
+      "cookRating": 4.97,
+      "cookReviewCount": 64,
+      "cookDistanceKm": 3.61,
+      "cookNeighborhood": "Montmartre · Paris 18e",
+      "status": "countered_by_cook",
+      "cookingPrice": 36,
+      "groceryCost": 16,
+      "ingredientBreakdown": [
+        {
+          "item": "Halal lamb & merguez artisanale",
+          "provider": "cook"
+        },
+        {
+          "item": "Organic semolina & 7 market vegetables",
+          "provider": "cook"
+        },
+        {
+          "item": "Saffron broth & nut-free spice blend",
+          "provider": "cook"
+        }
+      ],
+      "menuDescription": "Slow-braised lamb couscous + extra sweet onion confit & fresh mint tea complimentary.",
+      "readyTime": "20:00",
+      "placeType": "delivery",
+      "message": "Counter-offer at €36 cooking for 3 portions including slow-simmered broth and complimentary mint tea.",
+      "counterRound": 1,
+      "lastActionBy": "cook",
+      "history": [
+        {
+          "round": 1,
+          "actor": "cook",
+          "cookingPrice": 36,
+          "groceryCost": 16,
+          "note": "Proposed €36 cooking + €16 groceries (includes artisanal merguez & mint tea).",
+          "at": "2026-12-15T19:31:24.206Z"
+        }
+      ],
+      "createdAt": "2026-12-15T19:31:24.206Z",
+      "expiresAt": "2026-12-15T19:41:24.206Z"
+    },
+    {
+      "id": "off_203",
+      "requestId": "req_102",
+      "cookId": "cook_kenji",
+      "cookName": "Chef Kenji Takahashi",
+      "cookAvatar": "/src/assets/images/dish_pad_thai_1797362751254.jpg",
+      "cookRating": 4.88,
+      "cookReviewCount": 31,
+      "cookDistanceKm": 1.07,
+      "cookNeighborhood": "Le Marais · Paris 3e",
+      "status": "pending",
+      "cookingPrice": 24,
+      "groceryCost": 10,
+      "ingredientBreakdown": [
+        {
+          "item": "Aged tamarind paste, wild tiger prawns & garlic chives",
+          "provider": "cook"
+        },
+        {
+          "item": "Rice noodles, eggs, garlic & soy sauce",
+          "provider": "customer"
+        }
+      ],
+      "menuDescription": "75-minute hands-on Pad Thai wok session in my Marais kitchen (nut-free with toasted sesame crunch instead of peanuts).",
+      "readyTime": "18:30",
+      "placeType": "cook_home",
+      "message": "Happy to host you in Le Marais! I will swap peanuts for toasted pumpkin & sesame seeds due to your tree-nut allergy.",
+      "counterRound": 0,
+      "lastActionBy": "cook",
+      "history": [
+        {
+          "round": 0,
+          "actor": "cook",
+          "cookingPrice": 24,
+          "groceryCost": 10,
+          "note": "Accepted €24 workshop rate, nut-safe swap included.",
+          "at": "2026-12-15T19:31:24.206Z"
+        }
+      ],
+      "createdAt": "2026-12-15T19:31:24.206Z",
+      "expiresAt": "2026-12-15T19:41:24.206Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_901",
+      "requestId": "req_hist_1",
+      "offerId": "off_hist_1",
+      "customerId": "cust_camille",
+      "customerName": "Camille Laurent",
+      "customerAvatar": "/src/assets/images/cook_portrait_warm_1797362752778.jpg",
+      "cookId": "cook_priya",
+      "cookName": "Chef Priya Nair",
+      "cookAvatar": "/src/assets/images/dish_biryani_hyderabadi_1797362752364.jpg",
+      "city": "Paris",
+      "dishName": "Hyderabadi Saffron Lamb Biryani",
+      "cuisine": "Indian",
+      "photoUrl": "/src/assets/images/dish_biryani_hyderabadi_1797362752364.jpg",
+      "serviceType": "cook_for_me",
+      "placeType": "delivery",
+      "portions": 2,
+      "scheduledDate": "2026-12-14",
+      "scheduledTime": "20:00",
+      "exactAddressUnlocked": "14 Rue de la Roquette, 75011 Paris (Code 42B)",
+      "cookNeighborhood": "Saint-Germain · Paris 6e",
+      "cookLat": 48.8519,
+      "cookLng": 2.3338,
+      "customerNeighborhood": "Bastille · Paris 11e",
+      "customerLat": 48.8566,
+      "customerLng": 2.3712,
+      "status": "completed",
+      "cookingPrice": 30,
+      "groceryCost": 14,
+      "commissionRate": 0.15,
+      "commissionAmount": 4.5,
+      "serviceFee": 0.3,
+      "totalPaid": 44.3,
+      "cookPayout": 39.5,
+      "stripePaymentIntentId": "pi_test_3Qd9COOLIT901",
+      "paymentStatus": "released",
+      "receiptPhotoUrl": "/src/assets/images/dish_biryani_hyderabadi_1797362752364.jpg",
+      "receiptAmount": 14,
+      "receiptUploadedAt": "2026-12-14T19:32:24.206Z",
+      "messages": [
+        {
+          "id": "msg_1",
+          "senderId": "cook_priya",
+          "senderName": "Chef Priya Nair",
+          "senderRole": "cook",
+          "text": "Saffron biryani is sealed in the pot and cooling raita is packed!",
+          "photoUrl": "/src/assets/images/dish_biryani_hyderabadi_1797362752364.jpg",
+          "createdAt": "2026-12-14T19:32:24.206Z"
+        },
+        {
+          "id": "msg_2",
+          "senderId": "cust_camille",
+          "senderName": "Camille Laurent",
+          "senderRole": "customer",
+          "text": "Amazing aroma! Thank you so much Priya.",
+          "createdAt": "2026-12-14T19:32:24.206Z"
+        }
+      ],
+      "customerRating": {
+        "stars": 5,
+        "comment": "The saffron rice and tender lamb tasted straight from Hyderabad!",
+        "createdAt": "2026-12-14T19:32:24.206Z"
+      },
+      "cookRating": {
+        "stars": 5,
+        "comment": "Lovely customer, clear instructions and prompt confirmation.",
+        "createdAt": "2026-12-14T19:32:24.206Z"
+      },
+      "createdAt": "2026-12-14T19:32:24.206Z",
+      "updatedAt": "2026-12-14T19:32:24.206Z"
+    },
+    {
+      "id": "ord_902",
+      "requestId": "req_hist_2",
+      "offerId": "off_hist_2",
+      "customerId": "cust_camille",
+      "customerName": "Camille Laurent",
+      "customerAvatar": "/src/assets/images/cook_portrait_warm_1797362752778.jpg",
+      "cookId": "cook_nadia",
+      "cookName": "Chef Nadia Benali",
+      "cookAvatar": "/src/assets/images/cook_portrait_warm_1797362752778.jpg",
+      "city": "Paris",
+      "dishName": "Boeuf Bourguignon Cocotte",
+      "cuisine": "French",
+      "photoUrl": "/src/assets/images/dish_boeuf_bourguignon_1797362751572.jpg",
+      "serviceType": "cook_for_me",
+      "placeType": "pickup",
+      "portions": 2,
+      "scheduledDate": "2026-12-15",
+      "scheduledTime": "13:00",
+      "exactAddressUnlocked": "42 Boulevard de Belleville, 75020 Paris (Interphone Benali)",
+      "cookNeighborhood": "Belleville · Paris 11e",
+      "cookLat": 48.8672,
+      "cookLng": 2.3794,
+      "customerNeighborhood": "Bastille · Paris 11e",
+      "customerLat": 48.8566,
+      "customerLng": 2.3712,
+      "status": "cooking",
+      "cookingPrice": 28,
+      "groceryCost": 13.5,
+      "commissionRate": 0.15,
+      "commissionAmount": 4.2,
+      "serviceFee": 0.3,
+      "totalPaid": 41.8,
+      "cookPayout": 37.3,
+      "stripePaymentIntentId": "pi_test_3Qd9COOLIT902",
+      "paymentStatus": "held",
+      "receiptPhotoUrl": "/src/assets/images/dish_boeuf_bourguignon_1797362751572.jpg",
+      "receiptAmount": 13.5,
+      "receiptUploadedAt": "2026-12-15T19:31:24.206Z",
+      "messages": [
+        {
+          "id": "msg_3",
+          "senderId": "cook_nadia",
+          "senderName": "Chef Nadia Benali",
+          "senderRole": "cook",
+          "text": "Picked up Charolais beef at the butcher and started simmering with thyme & pearl onions.",
+          "photoUrl": "/src/assets/images/dish_boeuf_bourguignon_1797362751572.jpg",
+          "createdAt": "2026-12-15T19:31:24.206Z"
+        }
+      ],
+      "createdAt": "2026-12-15T19:31:24.206Z",
+      "updatedAt": "2026-12-15T19:31:24.206Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1",
+      "userId": "cust_camille",
+      "title": "2 live offers on Couscous Royal",
+      "body": "Chef Nadia Benali accepted €32 and Chef Aminata sent a counter-offer.",
+      "type": "offer",
+      "read": false,
+      "createdAt": "2026-12-15T19:31:24.206Z"
+    },
+    {
+      "id": "notif_2",
+      "userId": "cook_nadia",
+      "title": "Boeuf Bourguignon is in Cooking stage",
+      "body": "Remember to mark Ready when Camille can head to Belleville for pickup.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-12-15T19:31:24.206Z"
+    }
+  ],
+  "reports": [],
+  "config": {
+    "commissionRate": 0.15,
+    "serviceFeeEur": 0.3
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "COOLIT",
+    "slug": "coolit-home-on-a-plate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#161514"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "fr.coolit.app"
+    },
+    "android": {
+      "package": "fr.coolit.app"
+    }
+  }
+}

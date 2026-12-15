@@ -1,0 +1,6 @@
+{
+  "name": "COOLIT — Home on a plate",
+  "description": "Real-time neighborhood marketplace for authentic home-cooked cultural meals in France, with live price negotiation, escrow payments, and cook tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
